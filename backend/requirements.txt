@@ -1,0 +1,12 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+motor==3.7.0
+pymongo==4.11.1
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+python-multipart==0.0.20
+PyJWT[crypto]==2.10.1
+httpx==0.28.1
+cloudinary==1.42.2
+stripe==11.5.0
+svix==1.57.0
